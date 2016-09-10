@@ -15,7 +15,7 @@ name, colour, hasEffect & types.
 **[Valid Types]:** ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
 
 **Example:**  
-mods.base.Materials.add("Doughnutium", B18D74, true, ["ORE", "NUGGET", "INGOT", "BLOCK", "DUST"]);
+mods.base.Materials.add("Doughnutium", 11636084, true, ["ORE", "NUGGET", "INGOT", "BLOCK", "DUST"]);
 
 This would generate Glowing-looking Doughnutium Ore, Nugget, Ingot, Block & Dust.  
  
