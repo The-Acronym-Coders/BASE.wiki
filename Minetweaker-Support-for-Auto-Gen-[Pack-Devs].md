@@ -12,7 +12,7 @@ name, colour, hasEffect & types.
 **colour:** Being the Hex value for color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Hex-Value.   
 **hasEffect:** This applies a Enchanted-Book Kind of a Texture Effect to the specified material and types.  
 **types:** Types is simply what generic types you want the material to generate as.  
-[Valid Types]: ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
+**[Valid Types]:** ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
 
 **Example:**  
 mods.base.Materials.add("Doughnutium", B18D74, true, ["ORE", "NUGGET", "INGOT", "BLOCK", "DUST"]);
