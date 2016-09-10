@@ -4,15 +4,14 @@ Ores, Nuggets, Ingots, Storage Blocks, Gears, Dusts & Plates.
 [See Picture Below]
 ![](http://www.blamejared.com/content/2016-09-08_23-57-36.png)
 
-By default we ship with a few basic materials already included auto-genned in the mod.
-But in-case a pack maker would like to add more materials we do offer a simple way to implement custom materials through Minetweaker, the syntax is broken down into 4 parts.
+By default we ship with a few basic materials already included auto-genned in the mod. 
+But in-case a pack maker would like to add more materials we do offer a simple way to implement custom materials through Minetweaker, the syntax is broken down into 4 parts.  
+name, colour, hasEffect & types.  
 
-name, colour, hasEffect & types.
-
-name: Being the Material name; "Stone", "Wood", "Vibranium", "Unobtainium", "Doughnutium", etc
-colour: Being the Hex value for color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Hex-Value. 
-hasEffect: This applies a Enchanted-Book Kind of a Texture Effect to the specified material and types.
-types: Types is simply what generic types you want the material to generate as.
+name: Being the Material name; "Stone", "Wood", "Vibranium", "Unobtainium", "Doughnutium", etc  
+colour: Being the Hex value for color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Hex-Value.   
+hasEffect: This applies a Enchanted-Book Kind of a Texture Effect to the specified material and types.  
+types: Types is simply what generic types you want the material to generate as.  
            [Valid Types]: ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
 
 Example:
