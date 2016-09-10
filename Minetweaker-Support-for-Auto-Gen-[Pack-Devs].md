@@ -4,7 +4,7 @@ Ores, Nuggets, Ingots, Storage Blocks, Gears, Dusts & Plates.
 [See Picture Below]
 ![](http://www.blamejared.com/content/2016-09-08_23-57-36.png)
 
-By default we ship with a few basic materials already included auto-genned in the mod. 
+By default we ship with a few basic materials already included to auto-gen in the mod. 
 But in-case a pack maker would like to add more materials we do offer a simple way to implement custom materials through Minetweaker, the syntax is broken down into 4 parts.  
 name, colour, hasEffect & types.  
 
