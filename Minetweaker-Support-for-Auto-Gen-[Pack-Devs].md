@@ -1,4 +1,4 @@
-We currently support the ability to Automatically Generate New Materials like;
+We currently support the ability to Automatically Generate New Materials like;  
 Ores, Nuggets, Ingots, Storage Blocks, Gears, Dusts & Plates. 
 
 [See Picture Below]
