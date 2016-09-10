@@ -14,7 +14,7 @@ name, colour, hasEffect & types.
 **types:** Types is simply what generic types you want the material to generate as.  
            [Valid Types]: ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
 
-**Example:**
+**Example:**  
 mods.base.Materials.add("Doughnutium", B18D74, true, ["ORE", "NUGGET", "INGOT", "BLOCK", "DUST"]);
 
 This would generate Glowing-looking Doughnutium Ore, Nugget, Ingot, Block & Dust.  
