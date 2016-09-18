@@ -20,4 +20,5 @@ mods.base.Materials.add("Doughnutium", 11636084, true, ["ORE", "NUGGET", "INGOT"
 This would generate Glowing-looking Doughnutium Ore, Nugget, Ingot, Block & Dust.  
  
 With this as it's Color:   
-![](http://i.imgur.com/cbOp2qR.png)
+![](http://i.imgur.com/cbOp2qR.png)  
+[See "How to get an Int color" for More Information]
