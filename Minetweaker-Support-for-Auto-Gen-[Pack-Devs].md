@@ -9,7 +9,7 @@ But in-case a pack maker would like to add more materials we do offer a simple w
 name, colour, hasEffect & types.  
 
 **name:** Being the Material name; "Stone", "Wood", "Vibranium", "Unobtainium", "Doughnutium", etc  
-**colour:** Being the Hex value for color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Hex-Value.   
+**colour:** Being the Int-Color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Int-Color.   
 **hasEffect:** This applies a Enchanted-Book Kind of a Texture Effect to the specified material and types.  
 **types:** Types is simply what generic types you want the material to generate as.  
 **[Valid Types]:** ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
