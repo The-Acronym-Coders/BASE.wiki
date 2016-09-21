@@ -1,6 +1,7 @@
 
 **IMPORTANT INFORMATION:  
-Any BASE Scripts >NEEDS< to be placed in "Minecraft Instance/config/B.A.S.E/scripts folder, not the normal MT scripts"**
+Any BASE Scripts >NEEDS< to be placed in "Minecraft Instance/config/B.A.S.E/scripts folder,  
+not the normal MT scripts"**
 
 We currently support the ability to Automatically Generate New Materials like;  
 Ores, Nuggets, Ingots, Storage Blocks, Gears, Dusts & Plates. 
