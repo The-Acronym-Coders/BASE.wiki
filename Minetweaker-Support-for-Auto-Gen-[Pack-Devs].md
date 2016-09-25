@@ -13,14 +13,15 @@ By default we ship with a few basic materials already included to auto-gen in th
 But in-case a pack maker would like to add more materials we do offer a simple way to implement custom materials through Minetweaker, the syntax is broken down into 4 parts.  
 name, colour, hasEffect & types.  
 
-**name:** Being the Material name; "Stone", "Wood", "Vibranium", "Unobtainium", "Doughnutium", etc  
+**name:** Being the Material name; "Stone", "Wood", "Vibranium", "Unobtainium", "Doughnutium", etc
+**Meta Int:** Accepts a Int Number - **MUST BE OVER 15**
 **colour:** Being the Int-Color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Int-Color.   
 **hasEffect:** Uses a true/false boolean - This applies a Enchanted-Book Kind of a Texture Effect to the specified material and types.  
 **types:** Types is simply what generic types you want the material to generate as.  
 **[Valid Types]:** ORE, NUGGET, INGOT, BLOCK, DUST, GEAR, PLATE
 
 **Example:**  
-mods.base.Materials.add("Doughnutium", 11636084, true, ["ORE", "NUGGET", "INGOT", "BLOCK", "DUST"]);
+mods.base.Materials.add("Doughnutium", 33, 11636084, true, ["ORE", "NUGGET", "INGOT", "BLOCK", "DUST"]);
 
 This would generate Glowing-looking Doughnutium Ore, Nugget, Ingot, Block & Dust.  
  
