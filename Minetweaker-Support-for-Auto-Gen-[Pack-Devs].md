@@ -14,7 +14,7 @@ But in-case a pack maker would like to add more materials we do offer a simple w
 name, meta int, colour, hasEffect & types.  
 
 **name:** Being the Material name; "Stone", "Wood", "Vibranium", "Unobtainium", "Doughnutium", etc
-**Meta Int:** Accepts a Int Number - **MUST BE OVER 15**
+**Meta Int:** Accepts a Int Number - **MUST BE OVER 15**  
 **colour:** Being the Int-Color for the material at hand, Our auto-gen system works of a base grey-scale texture that we color using a Int-Color.   
 **hasEffect:** Uses a true/false boolean - This applies a Enchanted-Book Kind of a Texture Effect to the specified material and types.  
 **types:** Types is simply what generic types you want the material to generate as.  
