@@ -44,14 +44,14 @@ This sets the variable of "platinum" by registering the platinum variable as a m
 "Platinum" is the In-Game Material Name. 20 is the Meta Data, 
 8904681 is the Int Color and "false" is the boolean for having the "enchanted book" effect.
 
-finally:
-	platinum.registerNugget();
-	platinum.registerIngot();
-	platinum.registerDust();
-	platinum.registerGear();
-	platinum.registerPlate();
-	platinum.registerOre(3, 15, "pickaxe", 3);
-	platinum.registerBlock(5, 30, "pickaxe", 3);
+Finally:
+    platinum.registerNugget();
+    platinum.registerIngot();
+    platinum.registerDust();
+    platinum.registerGear();
+    platinum.registerPlate();
+    platinum.registerOre(3, 15, "pickaxe", 3);
+    platinum.registerBlock(5, 30, "pickaxe", 3);
 
 Registers the Items that should be generated under that material.
 Only "special case" here is for Ore and Block.
